@@ -1,6 +1,6 @@
 # 前言
 
-> 我覺得 Structure and Interpretation of Computer Programs — JavaScript Edition 裡面那些函數式寫法
+> 我覺得 Structure and Interpretation of Computer Programs 裡面那些函數式寫法
 > 
 > 是妖術，是妖術，是妖術 ....
 
