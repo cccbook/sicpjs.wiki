@@ -7,3 +7,4 @@
 * [元語言](meta)
 * [機器](machine)
 * [參考文獻](reference)
+* [Lambda Calculus](lambdaCalculus)
