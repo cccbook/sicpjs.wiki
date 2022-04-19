@@ -9,3 +9,4 @@
 * [參考文獻](reference)
 * [Lambda Calculus](lambdaCalculus)
 * [LISP](lisp)
+* [Closure](closure)
