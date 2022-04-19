@@ -2,6 +2,7 @@
 
 * https://github.com/ccc-c/minilisp
     * 來源 -- https://github.com/rui314/minilisp
+    * 用法 -- https://github.com/ccc-c/minilisp/tree/master/ccc
 
 又找到一個《小又好玩》的 C 語言程式
 
