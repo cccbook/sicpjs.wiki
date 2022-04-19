@@ -10,3 +10,5 @@
 * [Lambda Calculus](lambdaCalculus)
 * [LISP](lisp)
 * [Closure](closure)
+* [SICP](sicp)
+* [minilisp](minilisp)
