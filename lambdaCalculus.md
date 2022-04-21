@@ -1,5 +1,7 @@
 # Lambda Calculus
 
+* [Fun with Lambda Calculus in JS](https://github.com/gtramontina/lambda/)
+
 ## 文件
 
 * https://learnxinyminutes.com/docs/lambda-calculus/
